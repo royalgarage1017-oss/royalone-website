@@ -40,6 +40,9 @@ footer{padding:35px 0;background:#111b14;color:#dce8df}.foot{display:flex;justif
 <div class="two"><div><label for="date">Preferred date</label><input id="date" type="date" required></div><div><label for="time">Preferred time</label><select id="time" required><option value="">Select time</option><option>8:00 AM</option><option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option></select></div></div>
 <label for="service">Service required</label><select id="service" required><option value="Bike General Service – ₹450">Bike General Service – ₹450</option></select>
 <label for="message">Additional message (optional)</label><textarea id="message" placeholder="Anything else we should know?"></textarea>
+
+<div id="recaptcha-container"></div>
+<button class="btn" type="button" id="sendOtp">Send OTP</button>
 <button class="btn" style="width:100%;margin-top:18px" id="submitBooking" type="submit">Verify OTP & Submit Booking</button><div id="formStatus" class="status" role="status"></div>
 </form></div></div></section>
 <section class="section" id="about"><div class="wrap sectionHead"><span class="eyebrow">About RoyalOne</span><h2>Care you can count on</h2><p>RoyalOne makes it easier to request bike servicing and arrange pickup. Transparent estimates, clear communication and customer approval come first.</p></div></section>
